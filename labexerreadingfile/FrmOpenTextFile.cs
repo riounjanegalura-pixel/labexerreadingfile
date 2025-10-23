@@ -44,5 +44,12 @@ namespace labexerreadingfile
         {
             DisplayToList();
         }
+
+        private void btnViewRecords_Click(object sender, EventArgs e)
+        {
+            FrmStudentRecord studentRecord = new FrmStudentRecord();
+            studentRecord.Show();
+            this.Hide();
+        }
     }
 }
